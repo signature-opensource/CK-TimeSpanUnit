@@ -4,6 +4,6 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="CK.Core" Version="27.0.0-0.uc.1" />
+    <PackageReference Include="CK.Core" Version="27.0.0-0.uc-linux.0.ci.5" />
   </ItemGroup>
 </Project>
